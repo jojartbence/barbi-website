@@ -30,6 +30,7 @@ yarn-error.log
 
 # Environment & Configuration
 src/config.ts
+/config/deploy.config
 
 # Miscellaneous
 /.angular/cache

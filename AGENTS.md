@@ -7,6 +7,7 @@
 - Styling is SCSS. Components use separate `.ts`, `.html`, and `.scss` files.
 - Tests use Angular's Vitest unit-test builder.
 - The Web3Forms access key belongs in untracked `src/config.ts`, using `src/config.example.ts` as the template.
+- Local SSH deployment settings, including destination and key path, are kept in gitignored `config/deploy.config`, with a tracked template at `config/deploy.config.example`; run `npm run deploy` to build and publish the site.
 - The site presents Simon Barbara, a Hungarian psychologist, coach, and HR professional.
 - It offers coaching for workplace, career, leadership, decision-making, confidence, and professional growth challenges.
 - Sessions can take place in Budapest or online. The typical coaching process is 10-12, 60-minute sessions.

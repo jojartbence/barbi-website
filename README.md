@@ -23,10 +23,10 @@ ng serve --host 0.0.0.0
 
 ### Publish to web hosting via SSH
 
+Copy `config/deploy.config.example` to `config/deploy.config` and configure the deployment destination. The local config is gitignored. To build and publish the site, run:
+
 ```bash
-rm -rf dist/
-ng build --configuration production
-rsync -avz dist/barbi-website/browser/ <USERNAME>@<WEBHOST>:/web/<WEBSITE_NAME>/
+npm run deploy
 ```
 
 ### Publish to github pages (no longer in use)
